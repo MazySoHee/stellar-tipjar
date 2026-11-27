@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  color-scheme: light;
+  font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  background-color: #F4F1EA;
+  color: #111111;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #F4F1EA;
+  background-image: radial-gradient(#d5d0c3 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+  color: #111111;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  color: #111111;
+}
+
+.neo-btn {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.neo-btn:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #111111 !important;
+}
+
+.neo-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #111111 !important;
+}
